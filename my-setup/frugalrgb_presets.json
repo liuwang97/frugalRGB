@@ -1,0 +1,155 @@
+{
+  "on": {
+    "color": [
+      250,
+      197,
+      155
+    ],
+    "devices": {
+      "ENE DDR5 (0x71)|All LEDs": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x71)|LED 1": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x71)|LED 2": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x71)|LED 3": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x71)|LED 4": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x71)|LED 5": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x71)|LED 6": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x71)|LED 7": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x71)|LED 8": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x73)|All LEDs": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x73)|LED 1": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x73)|LED 2": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x73)|LED 3": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x73)|LED 4": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x73)|LED 5": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x73)|LED 6": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x73)|LED 7": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      },
+      "ENE DDR5 (0x73)|LED 8": {
+        "enabled": true,
+        "color": [
+          200,
+          255,
+          255
+        ]
+      }
+    }
+  }
+}
